@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+
+# --- Virtual envs ---
+venv/
+.venv/
+freq_env/
+env/
+
+# --- IDEs ---
+.idea/
+.vscode/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Outputs (optional) ---
+results/
+outputs/
+*.log
